@@ -1,6 +1,6 @@
 # k-education-tutorial
 
-K1966 · 分步教程模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1966 · 分步教程模型 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 分步教学课程进度状态机，要求当前课时评测通过后才解锁下一课时并准确标记结课状态，禁止未通过跳课。
 
@@ -11,7 +11,7 @@ K1966 · 分步教程模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import education_tutorial;`：
 
 ```sh
-k add kense-labs/k-education-tutorial --version "^0.1.0"
+k add kense-labs/k-education-tutorial --version "^0.1.1"
 k lock
 k audit
 ```
