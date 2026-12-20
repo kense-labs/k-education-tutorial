@@ -10,5 +10,10 @@ fn main() {
     let blk = education_tutorial::next_lesson(1, 3, false);
     assert(!blk.ok && blk.rc == 2);
     assert(education_tutorial::tutorial_diagnostic(blk.rc) == "current_lesson_not_passed");
+
+    let e1 = education_tutorial::next_lesson(0, 3, true);
+    assert(!e1.ok && e1.rc == 1);
+    assert(education_tutorial::tutorial_diagnostic(0) == "ok");
+    assert(education_tutorial::tutorial_diagnostic(1) == "invalid_lesson_index");
     print("E2E OK");
 }
