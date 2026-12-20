@@ -1,7 +1,7 @@
 namespace education_tutorial;
 
 import std;
-import .internal.core;
+import .internal.education_tutorial_core;
 
 struct TutorialProgress {
     ok:        bool = false,
@@ -17,7 +17,7 @@ fn tutorial_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn next_lesson(current_idx: i64, total_lessons: i64, current_passed: bool) -> TutorialProgress {
-    if !core::valid_bounds(current_idx, total_lessons) {
+    if !education_tutorial_core::valid_bounds(current_idx, total_lessons) {
         return TutorialProgress { ok: false, rc: 1, .. };
     }
     if !current_passed {
