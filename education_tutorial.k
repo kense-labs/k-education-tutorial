@@ -10,13 +10,13 @@ struct TutorialProgress {
     completed: bool = false,
 }
 
-fn tutorial_diagnostic(rc: i64) -> const u8[:] {
+inline fn tutorial_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_lesson_index"; }
     return "current_lesson_not_passed";
 }
 
-fn next_lesson(current_idx: i64, total_lessons: i64, current_passed: bool) -> TutorialProgress {
+inline fn next_lesson(current_idx: i64, total_lessons: i64, current_passed: bool) -> TutorialProgress {
     if !education_tutorial_core::valid_bounds(current_idx, total_lessons) {
         return TutorialProgress { ok: false, rc: 1, .. };
     }
